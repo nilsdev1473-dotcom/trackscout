@@ -1,0 +1,18 @@
+{
+  "project": "trackscout",
+  "vision": "Rekordbox meets Linear — dark, precise, minimal, functional",
+  "stories": [
+    { "id": 1, "title": "Project setup, design system, fonts, globals.css, layout", "status": "pending" },
+    { "id": 2, "title": "Shared UI components: Button, Badge, Input, Table skeleton with Framer Motion", "status": "pending" },
+    { "id": 3, "title": "API route: POST /api/scrape — accepts 1001Tracklists URL, scrapes with cheerio, returns tracks[]", "status": "pending" },
+    { "id": 4, "title": "Home page: URL input form, submit handler, loading state animation", "status": "pending" },
+    { "id": 5, "title": "Tracklist table: columns artist, title, SoundCloud link, Beatport link, status badge", "status": "pending" },
+    { "id": 6, "title": "Select all / individual row checkboxes with selection state", "status": "pending" },
+    { "id": 7, "title": "Search/filter bar — filters rows live by artist or title", "status": "pending" },
+    { "id": 8, "title": "Export CSV button — exports selected (or all) tracks", "status": "pending" },
+    { "id": 9, "title": "Open all Beatport links button — opens selected rows' Beatport URLs in new tabs", "status": "pending" },
+    { "id": 10, "title": "Duplicate detection — highlight rows where track appears 2+ times in list", "status": "pending" },
+    { "id": 11, "title": "Polished empty/error/loading states, Framer Motion stagger animations on table rows", "status": "pending" },
+    { "id": 12, "title": "SEO meta tags, favicon, vercel.json, final build pass, deploy", "status": "pending" }
+  ]
+}
